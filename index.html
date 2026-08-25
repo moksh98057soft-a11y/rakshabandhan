@@ -1,0 +1,1270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For My Didi ❤️ | Raksha Bandhan</title>
+
+<style>
+
+/* =========================================================
+   BASIC
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    background: #05040b;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+
+/* =========================================================
+   MAIN CINEMATIC SCENE
+========================================================= */
+
+.scene {
+    position: relative;
+
+    width: 100vw;
+    height: 100vh;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 5%,
+            rgba(255, 80, 80, 0.25),
+            transparent 28%
+        ),
+
+        radial-gradient(
+            ellipse at 15% 55%,
+            rgba(255, 150, 40, 0.12),
+            transparent 25%
+        ),
+
+        radial-gradient(
+            ellipse at 90% 55%,
+            rgba(220, 30, 90, 0.16),
+            transparent 25%
+        ),
+
+        linear-gradient(
+            180deg,
+            #030711 0%,
+            #08101d 30%,
+            #190b22 55%,
+            #360a25 78%,
+            #12040f 100%
+        );
+}
+
+
+/* =========================================================
+   CINEMATIC RED/PINK LIGHT IN SKY
+========================================================= */
+
+.skyLight {
+    position: absolute;
+
+    width: 750px;
+    height: 420px;
+
+    left: 50%;
+    top: -180px;
+
+    transform: translateX(-50%);
+
+    background:
+        radial-gradient(
+            ellipse,
+            rgba(255, 70, 80, .48),
+            rgba(255, 50, 70, .18),
+            transparent 70%
+        );
+
+    filter: blur(35px);
+
+    animation: skyGlow 5s infinite alternate;
+}
+
+@keyframes skyGlow {
+
+    from {
+        opacity: .55;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+
+/* =========================================================
+   VIGNETTE
+========================================================= */
+
+.vignette {
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 100;
+
+    pointer-events: none;
+
+    box-shadow:
+        inset 0 0 170px rgba(0,0,0,.95);
+}
+
+
+/* =========================================================
+   STARS
+========================================================= */
+
+.star {
+    position: absolute;
+
+    width: 3px;
+    height: 3px;
+
+    border-radius: 50%;
+
+    background: white;
+
+    box-shadow:
+        0 0 8px white;
+
+    animation: starTwinkle 2s infinite alternate;
+}
+
+@keyframes starTwinkle {
+
+    from {
+        opacity: .15;
+        transform: scale(.6);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1.4);
+    }
+}
+
+
+/* =========================================================
+   GOLDEN BOKEH
+========================================================= */
+
+.bokeh {
+    position: absolute;
+
+    border-radius: 50%;
+
+    background: #ffb52e;
+
+    box-shadow:
+        0 0 15px #ff9d2e,
+        0 0 40px rgba(255,150,30,.75);
+
+    animation: bokehAnimation 4s infinite alternate;
+}
+
+@keyframes bokehAnimation {
+
+    from {
+        opacity: .35;
+        transform: scale(.75);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1.15);
+    }
+}
+
+
+/* =========================================================
+   MOON
+========================================================= */
+
+.moon {
+    position: absolute;
+
+    right: 10%;
+    top: 7%;
+
+    width: 100px;
+    height: 100px;
+
+    border-radius: 50%;
+
+    background: #fff4c5;
+
+    box-shadow:
+        0 0 25px #fff4c5,
+        0 0 70px rgba(255,240,180,.4);
+}
+
+.moon::before {
+    content: "";
+
+    position: absolute;
+
+    width: 18px;
+    height: 18px;
+
+    left: 22px;
+    top: 27px;
+
+    border-radius: 50%;
+
+    background: #e3d49b;
+}
+
+.moon::after {
+    content: "";
+
+    position: absolute;
+
+    width: 13px;
+    height: 13px;
+
+    right: 20px;
+    bottom: 22px;
+
+    border-radius: 50%;
+
+    background: #e3d49b;
+}
+
+
+/* =========================================================
+   STRING LIGHTS
+========================================================= */
+
+.stringLights {
+    position: absolute;
+
+    top: 7%;
+    left: 8%;
+    right: 8%;
+
+    height: 60px;
+
+    border-top: 2px solid rgba(255,190,80,.45);
+
+    transform: rotate(2deg);
+}
+
+.bulb {
+    position: absolute;
+
+    top: -5px;
+
+    width: 9px;
+    height: 15px;
+
+    border-radius: 50%;
+
+    background: #ffd166;
+
+    box-shadow:
+        0 0 8px #ffd166,
+        0 0 25px #ff9d00;
+
+    animation: bulbGlow 1.4s infinite alternate;
+}
+
+@keyframes bulbGlow {
+
+    from {
+        opacity: .35;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+
+/* =========================================================
+   FLOOR / RANGOLI
+========================================================= */
+
+.floor {
+    position: absolute;
+
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    height: 30%;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(20,4,20,.1),
+            rgba(4,2,8,.95)
+        );
+}
+
+.rangoli {
+    position: absolute;
+
+    left: 50%;
+    bottom: -190px;
+
+    width: 750px;
+    height: 390px;
+
+    transform: translateX(-50%);
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            ellipse,
+            rgba(255,60,100,.25),
+            transparent 62%
+        );
+
+    border: 2px solid rgba(255,170,80,.25);
+
+    box-shadow:
+        0 0 70px rgba(255,70,100,.18),
+        inset 0 0 60px rgba(255,180,80,.12);
+}
+
+
+/* =========================================================
+   INTRO MOVIE
+========================================================= */
+
+.intro {
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 200;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            rgba(30,15,40,.35),
+            rgba(0,0,0,.97)
+        );
+
+    animation: introDisappear 6s forwards;
+}
+
+.introContent {
+    width: 90%;
+
+    color: #ffd978;
+
+    font-size: clamp(
+        28px,
+        5vw,
+        65px
+    );
+
+    line-height: 1.35;
+
+    letter-spacing: 5px;
+
+    text-shadow:
+        0 0 8px #ffbd45,
+        0 0 25px #ff9d2e,
+        0 0 45px rgba(255,160,30,.6);
+
+    animation: introText 6s forwards;
+}
+
+.introContent::before {
+    content: "✦ ───────── ❈ ───────── ✦";
+
+    display: block;
+
+    font-size: 22px;
+
+    margin-bottom: 30px;
+
+    color: #ffe69a;
+}
+
+.introContent::after {
+    content: "♥";
+
+    display: block;
+
+    margin-top: 30px;
+
+    font-size: 40px;
+
+    color: #ff6b81;
+
+    text-shadow:
+        0 0 15px #ff365c;
+}
+
+@keyframes introText {
+
+    0% {
+        opacity: 0;
+
+        transform:
+            scale(.75);
+
+        letter-spacing: 15px;
+    }
+
+    18% {
+        opacity: 1;
+
+        transform:
+            scale(1);
+
+        letter-spacing: 5px;
+    }
+
+    65% {
+        opacity: 1;
+
+        transform:
+            scale(1);
+    }
+
+    100% {
+        opacity: 0;
+
+        transform:
+            scale(1.15);
+    }
+}
+
+@keyframes introDisappear {
+
+    0% {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    72% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+        visibility: hidden;
+    }
+}
+
+
+/* =========================================================
+   MAIN GREETING
+========================================================= */
+
+.greeting {
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 50;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    opacity: 0;
+
+    animation:
+        greetingAppear 2s forwards;
+
+    animation-delay: 5.6s;
+}
+
+@keyframes greetingAppear {
+
+    from {
+        opacity: 0;
+
+        transform:
+            scale(.75);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            scale(1);
+    }
+}
+
+
+/* =========================================================
+   DECORATION
+========================================================= */
+
+.decoration {
+    color: #ffd166;
+
+    font-size: 25px;
+
+    letter-spacing: 5px;
+
+    text-shadow:
+        0 0 8px #ffd166,
+        0 0 25px rgba(255,170,50,.7);
+}
+
+.goldLine {
+    width: 260px;
+    height: 2px;
+
+    margin: 15px auto;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            #ffd166,
+            transparent
+        );
+
+    box-shadow:
+        0 0 12px #ffd166;
+}
+
+
+/* =========================================================
+   HAPPY
+========================================================= */
+
+.happy {
+    margin-top: 10px;
+
+    font-size: clamp(
+        28px,
+        4vw,
+        48px
+    );
+
+    color: #fff;
+
+    letter-spacing: 9px;
+
+    text-shadow:
+        0 0 10px white,
+        0 0 25px #ffbd45;
+}
+
+
+/* =========================================================
+   RAKSHABANDHAN
+========================================================= */
+
+.raksha {
+    margin-top: 5px;
+
+    font-size: clamp(
+        43px,
+        8vw,
+        105px
+    );
+
+    font-weight: bold;
+
+    letter-spacing: 3px;
+
+    background:
+        linear-gradient(
+            180deg,
+            #fff8c2 0%,
+            #ffd166 40%,
+            #d88b19 75%,
+            #8f4b08 100%
+        );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    color: transparent;
+
+    filter:
+        drop-shadow(0 5px 4px rgba(0,0,0,.8))
+        drop-shadow(0 0 10px rgba(255,180,50,.65));
+
+    animation:
+        goldenGlow 2s infinite alternate;
+}
+
+@keyframes goldenGlow {
+
+    from {
+        filter:
+            drop-shadow(0 5px 4px rgba(0,0,0,.8))
+            drop-shadow(0 0 8px rgba(255,180,50,.4));
+    }
+
+    to {
+        filter:
+            drop-shadow(0 5px 4px rgba(0,0,0,.8))
+            drop-shadow(0 0 22px rgba(255,180,50,.8));
+    }
+}
+
+
+/* =========================================================
+   BEHAN
+========================================================= */
+
+.behan {
+    margin-top: 12px;
+
+    font-size: clamp(
+        25px,
+        4vw,
+        45px
+    );
+
+    color: #fff1c4;
+
+    letter-spacing: 12px;
+
+    text-shadow:
+        0 0 12px #ff5277;
+}
+
+
+/* =========================================================
+   RAKHIS
+========================================================= */
+
+.rakhi {
+    position: absolute;
+
+    width: 175px;
+    height: 175px;
+
+    z-index: 40;
+
+    animation: rakhiFloat 4s infinite ease-in-out;
+}
+
+.leftRakhi {
+    left: 2%;
+    bottom: 13%;
+
+    transform: rotate(-18deg);
+}
+
+.rightRakhi {
+    right: 2%;
+    bottom: 13%;
+
+    transform: rotate(18deg);
+}
+
+.rakhiThread {
+    position: absolute;
+
+    top: 82px;
+    left: -30px;
+
+    width: 235px;
+    height: 8px;
+
+    border-radius: 20px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #70102a,
+            #e5224b,
+            #ff5270,
+            #e5224b,
+            #70102a
+        );
+
+    box-shadow:
+        0 0 10px rgba(255,40,70,.4);
+}
+
+.rakhiCenter {
+    position: absolute;
+
+    left: 50%;
+    top: 50%;
+
+    width: 85px;
+    height: 85px;
+
+    transform:
+        translate(-50%,-50%);
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            #d91e40 0 17%,
+            #fff0a0 18% 28%,
+            #ffbd35 29% 42%,
+            #a75b13 43% 52%,
+            #ffd45c 53% 67%,
+            #9d1738 68% 100%
+        );
+
+    border: 5px solid #ffd166;
+
+    box-shadow:
+        0 0 18px #ffd166,
+        0 0 40px rgba(255,170,40,.65);
+
+    z-index: 3;
+}
+
+.rakhiCenter::before,
+.rakhiCenter::after {
+    content: "◆";
+
+    position: absolute;
+
+    color: #fff1a6;
+
+    font-size: 15px;
+}
+
+.rakhiCenter::before {
+    top: -27px;
+    left: 28px;
+}
+
+.rakhiCenter::after {
+    bottom: -27px;
+    left: 28px;
+}
+
+@keyframes rakhiFloat {
+
+    0%,100% {
+        transform:
+            translateY(0)
+            rotate(-18deg);
+    }
+
+    50% {
+        transform:
+            translateY(-18px)
+            rotate(-10deg);
+    }
+}
+
+
+/* =========================================================
+   DIYA
+========================================================= */
+
+.diyaGlow {
+    position: absolute;
+
+    left: 8%;
+    bottom: 7%;
+
+    width: 180px;
+    height: 180px;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(255,180,50,.45),
+            transparent 70%
+        );
+
+    filter: blur(10px);
+}
+
+.diya {
+    position: absolute;
+
+    left: 10%;
+    bottom: 9%;
+
+    width: 100px;
+    height: 45px;
+
+    background:
+        linear-gradient(
+            #e58b3d,
+            #863521
+        );
+
+    border-radius:
+        0 0 55px 55px;
+
+    border: 3px solid #ffbd66;
+
+    box-shadow:
+        0 0 25px rgba(255,150,40,.4);
+}
+
+.flame {
+    position: absolute;
+
+    left: 35px;
+    bottom: 30px;
+
+    width: 28px;
+    height: 58px;
+
+    background:
+        radial-gradient(
+            ellipse at center bottom,
+            #fff6b0 0 18%,
+            #ffd166 35%,
+            #ff8c00 65%,
+            transparent 70%
+        );
+
+    border-radius:
+        50% 50% 50% 0;
+
+    transform:
+        rotate(-45deg);
+
+    filter:
+        drop-shadow(0 0 12px #ffb000);
+
+    animation:
+        flameMove 1s infinite alternate;
+}
+
+@keyframes flameMove {
+
+    from {
+        transform:
+            rotate(-45deg)
+            scale(.9);
+    }
+
+    to {
+        transform:
+            rotate(-42deg)
+            scale(1.1);
+    }
+}
+
+
+/* =========================================================
+   FLOWERS
+========================================================= */
+
+.flowers {
+    position: absolute;
+
+    right: 4%;
+    bottom: 5%;
+
+    font-size: 90px;
+
+    z-index: 20;
+
+    filter:
+        drop-shadow(0 0 15px rgba(255,50,100,.4));
+}
+
+
+/* =========================================================
+   FALLING PETALS
+========================================================= */
+
+.petal {
+    position: absolute;
+
+    z-index: 30;
+
+    font-size: 22px;
+
+    animation:
+        petalFall 7s linear infinite;
+}
+
+@keyframes petalFall {
+
+    0% {
+        transform:
+            translateY(-100px)
+            rotate(0deg);
+
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 1;
+    }
+
+    100% {
+        transform:
+            translateY(110vh)
+            rotate(400deg);
+
+        opacity: 0;
+    }
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.footer {
+    position: absolute;
+
+    z-index: 60;
+
+    bottom: 3%;
+
+    width: 100%;
+
+    text-align: center;
+
+    color: #ffd166;
+
+    font-size: 18px;
+
+    letter-spacing: 3px;
+
+    opacity: 0;
+
+    animation:
+        footerAppear 2s forwards;
+
+    animation-delay: 7s;
+}
+
+@keyframes footerAppear {
+
+    to {
+        opacity: 1;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 700px) {
+
+    .rakhi {
+        transform: scale(.65);
+    }
+
+    .leftRakhi {
+        left: -55px;
+    }
+
+    .rightRakhi {
+        right: -55px;
+    }
+
+    .flowers {
+        font-size: 55px;
+    }
+
+    .diya {
+        transform: scale(.75);
+        transform-origin: bottom left;
+    }
+
+    .behhan {
+        letter-spacing: 5px;
+    }
+
+    .introContent {
+        letter-spacing: 2px;
+    }
+}
+
+</style>
+</head>
+
+
+<body>
+
+<div class="scene">
+
+    <!-- =====================================================
+         CINEMATIC BACKGROUND
+    ====================================================== -->
+
+    <div class="skyLight"></div>
+
+    <!-- STARS -->
+
+    <div class="star" style="left:5%;top:13%"></div>
+    <div class="star" style="left:12%;top:27%"></div>
+    <div class="star" style="left:19%;top:9%"></div>
+    <div class="star" style="left:27%;top:20%"></div>
+    <div class="star" style="left:35%;top:11%"></div>
+    <div class="star" style="left:43%;top:26%"></div>
+    <div class="star" style="left:52%;top:9%"></div>
+    <div class="star" style="left:61%;top:20%"></div>
+    <div class="star" style="left:70%;top:11%"></div>
+    <div class="star" style="left:78%;top:25%"></div>
+    <div class="star" style="left:88%;top:14%"></div>
+    <div class="star" style="left:95%;top:28%"></div>
+
+
+    <!-- GOLDEN BOKEH -->
+
+    <div class="bokeh"
+         style="width:32px;height:32px;left:4%;top:5%">
+    </div>
+
+    <div class="bokeh"
+         style="width:17px;height:17px;left:12%;top:17%">
+    </div>
+
+    <div class="bokeh"
+         style="width:24px;height:24px;left:20%;top:8%">
+    </div>
+
+    <div class="bokeh"
+         style="width:14px;height:14px;left:28%;top:28%">
+    </div>
+
+    <div class="bokeh"
+         style="width:28px;height:28px;right:4%;top:5%">
+    </div>
+
+    <div class="bokeh"
+         style="width:18px;height:18px;right:14%;top:18%">
+    </div>
+
+    <div class="bokeh"
+         style="width:25px;height:25px;right:22%;top:8%">
+    </div>
+
+
+    <!-- MOON -->
+
+    <div class="moon"></div>
+
+
+    <!-- STRING LIGHTS -->
+
+    <div class="stringLights">
+
+        <div class="bulb" style="left:4%"></div>
+        <div class="bulb" style="left:18%"></div>
+        <div class="bulb" style="left:32%"></div>
+        <div class="bulb" style="left:47%"></div>
+        <div class="bulb" style="left:62%"></div>
+        <div class="bulb" style="left:77%"></div>
+        <div class="bulb" style="left:92%"></div>
+
+    </div>
+
+
+    <!-- =====================================================
+         INTRODUCTION
+    ====================================================== -->
+
+    <div class="intro">
+
+        <div class="introContent">
+
+            A VERY SPECIAL DAY<br>
+
+            FOR ME AND YOU DIDI
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         RANGOLI / FLOOR
+    ====================================================== -->
+
+    <div class="floor"></div>
+
+    <div class="rangoli"></div>
+
+
+    <!-- =====================================================
+         DIYA
+    ====================================================== -->
+
+    <div class="diyaGlow"></div>
+
+    <div class="diya">
+
+        <div class="flame"></div>
+
+    </div>
+
+
+    <!-- =====================================================
+         FLOWERS
+    ====================================================== -->
+
+    <div class="flowers">
+
+        🌺 🌼
+
+    </div>
+
+
+    <!-- =====================================================
+         RAKHI LEFT
+    ====================================================== -->
+
+    <div class="rakhi leftRakhi">
+
+        <div class="rakhiThread"></div>
+
+        <div class="rakhiCenter"></div>
+
+    </div>
+
+
+    <!-- =====================================================
+         RAKHI RIGHT
+    ====================================================== -->
+
+    <div class="rakhi rightRakhi">
+
+        <div class="rakhiThread"></div>
+
+        <div class="rakhiCenter"></div>
+
+    </div>
+
+
+    <!-- =====================================================
+         FALLING FLOWER PETALS
+    ====================================================== -->
+
+    <div class="petal"
+         style="left:5%;animation-delay:0s">
+        🌸
+    </div>
+
+    <div class="petal"
+         style="left:17%;animation-delay:2s">
+        🌹
+    </div>
+
+    <div class="petal"
+         style="left:30%;animation-delay:4s">
+        🌸
+    </div>
+
+    <div class="petal"
+         style="left:43%;animation-delay:1s">
+        🌺
+    </div>
+
+    <div class="petal"
+         style="left:57%;animation-delay:3s">
+        🌸
+    </div>
+
+    <div class="petal"
+         style="left:70%;animation-delay:5s">
+        🌹
+    </div>
+
+    <div class="petal"
+         style="left:84%;animation-delay:2s">
+        🌸
+    </div>
+
+    <div class="petal"
+         style="left:95%;animation-delay:4s">
+        🌺
+    </div>
+
+
+    <!-- =====================================================
+         FINAL GREETING
+    ====================================================== -->
+
+    <div class="greeting">
+
+        <div class="decoration">
+            ✦ ───── ❈ ───── ✦
+        </div>
+
+        <div class="goldLine"></div>
+
+        <div class="happy">
+            HAPPY
+        </div>
+
+        <div class="raksha">
+            RAKSHABANDHAN
+        </div>
+
+        <div class="behan">
+            ❤️ BEHAN ❤️
+        </div>
+
+        <div class="goldLine"></div>
+
+        <div class="decoration">
+            ✦ ───── ❈ ───── ✦
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <div class="footer">
+
+        A BOND THAT LASTS FOREVER ❤️ By your Coder Brother Saini❤❤💞💝💖😀😀🌹
+
+    </div>
+
+
+    <!-- CINEMATIC VIGNETTE -->
+
+    <div class="vignette"></div>
+
+</div>
+
+</body>
+</html>
